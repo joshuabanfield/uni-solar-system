@@ -1,0 +1,100 @@
+{
+    "Planets": [
+        {
+            "id": 1,
+            "name": "Mercury",
+            "size": 1,
+            "distance": 15,
+            "texture": "./assets/textures/mercury.jpg",
+            "orbitSpeed": 0.005,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/mercury",
+            "description": "Mercury is the smallest planet in our solar system.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/05/mercury-from-messenger-pia15160-1920x640-1.jpg?resize=1536,512"
+        },
+        {
+            "id": 2,
+            "name": "Venus",
+            "size": 1.2,
+            "distance": 20,
+            "texture": "./assets/textures/venus.jpg",
+            "orbitSpeed": 0.004,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/venus",
+            "description": "Venus is the second planet from the Sun.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/05/venus-mariner-10-pia23791-1920x640-1.jpg?resize=1536,512"
+        },
+        {
+            "id": 3,
+            "name": "Earth",
+            "size": 1.3,
+            "distance": 25,
+            "texture": "./assets/textures/earth.jpg",
+            "orbitSpeed": 0.003,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/earth",
+            "description": "Earth is the third planet from the Sun and our home.",
+            "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001016/GSFC_20171208_Archive_e001016~large.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Mars",
+            "size": 0.8,
+            "distance": 30,
+            "texture": "./assets/textures/mars.jpg",
+            "orbitSpeed": 0.0025,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/mars",
+            "description": "Mars is the fourth planet from the Sun.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/05/venus-mariner-10-pia23791-1920x640-1.jpg?resize=1536,512"
+        },
+        {
+            "id": 5,
+            "name": "Jupiter",
+            "size": 4.5,
+            "distance": 40,
+            "texture": "./assets/textures/jupiter.jpg",
+            "orbitSpeed": 0.002,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/jupiter",
+            "description": "Jupiter is the largest planet in our solar system.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/05/jupiter-marble-pia22946-1920x640-1.jpg?resize=1536,512"
+        },
+        {
+            "id": 6,
+            "name": "Saturn",
+            "size": 3.7,
+            "distance": 55,
+            "texture": "./assets/textures/saturn.jpg",
+            "orbitSpeed": 0.0018,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/saturn",
+            "description": "Saturn is known for its prominent ring system.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/05/saturn-farewell-pia21345-sse-banner-1920x640-1.jpg?resize=1536,512"
+        },
+        {
+            "id": 7,
+            "name": "Uranus",
+            "size": 2.5,
+            "distance": 70,
+            "texture": "./assets/textures/uranus.jpg",
+            "orbitSpeed": 0.0015,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/uranus",
+            "description": "Uranus is the seventh planet from the Sun.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/06/uranus-pia18182-1920x640-1-jpg.webp?resize=1536,512"
+        },
+        {
+            "id": 8,
+            "name": "Neptune",
+            "size": 2.4,
+            "distance": 85,
+            "texture": "./assets/textures/neptune.jpg",
+            "orbitSpeed": 0.0012,
+            "rotationSpeed": 0.01,
+            "info": "https://science.nasa.gov/neptune",
+            "description": "Neptune is the eighth planet from the Sun.",
+            "image": "https://science.nasa.gov/wp-content/uploads/2023/06/neptune-pia01492-1920x640-2-jpg.webp?resize=1536,512"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.popup {
+  position: absolute;
+  display: none;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  max-width: 300px;
+  font-family: 'Arial', sans-serif;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.popup.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.popup h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+}
+
+.popup p {
+  margin: 10px 0;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.popup img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.popup .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.popup a,
+.popup button {
+  flex: 1;
+  padding: 10px 15px;
+  text-align: center;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  color: #fff;
+  margin-right: 10px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup a {
+  background-color: #007BFF;
+}
+
+.popup a:hover {
+  background-color: #0056b3;
+}
+
+.popup button {
+  background-color: #dc3545;
+  border: none;
+}
+
+.popup button:hover {
+  background-color: #c82333;
+}
+
+.popup a:last-child,
+.popup button:last-child {
+  margin-right: 0;
+}
